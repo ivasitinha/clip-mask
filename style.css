@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px 120px 20px;
+  gap: 140px;
+  overflow-x: hidden; /* Evita rolagem horizontal se a tela for pequena */
+}
+
+.card {
+  text-align: center;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* TÍTULO COM EFEITO E FONTE AUTORESFONCIVA */
+.title {
+  font-family: 'Playfair Display', serif;
+  /* clamp(mínimo, preferido, máximo) -> se adapta à tela sem cortar nenhuma letra */
+  font-size: clamp(3.5rem, 15vw, 13rem);
+  font-weight: 900;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  line-height: 0.95;
+  margin: 0 auto 20px auto;
+ 
+  /* Adiciona uma folga nas pontas para evitar cortar a última letra (como A de BARCELONA */
+  padding: 0 0.12em;
+  white-space: nowrap;
+
+  /* Efeito de imagem fixa (Parallax) */
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  /* Sombra leve para destaque */
+  filter: drop-shadow(2px 4px 8px rgba(0, 0, 0, 0.12));
+}
+
+/* Imagens das Cidades */
+.espanha {
+  background-image: url('1.jpg');
+}
+
+.italia {
+  background-image: url('2.jpg');
+}
+
+.japao {
+  background-image: url('3.jpg');
+}
+
+.brasil {
+  background-image: url('4.jpg');
+}
+
+/* Texto e Botões */
+.description {
+  color: #222222;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 auto 25px auto;
+  max-width: 680px;
+  font-weight: 400;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 1px solid #111111;
+  color: #111111;
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  background: transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #111111;
+  color: #ffffff;
+}
